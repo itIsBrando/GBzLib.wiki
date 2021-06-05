@@ -10,7 +10,7 @@ List of routines:
  - [obj_set_flag](#obj_set_flag)
  - [obj_get_flag](#obj_get_flag)
  - [obj_set_position](#obj_set_position)
- - [obj_get_position](#obj_get_positon)
+ - [obj_get_position](#obj_get_position)
 
 # obj_init
  - Initializes shadow OAM
@@ -39,10 +39,30 @@ List of routines:
 
 
 # obj_set_tile
+ - Gets the tile number for a sprite.
+
+**Parameters**: `A` - sprite number (0-39)
+
+**Outputs**: `D` - tile number
+
+**Destroys**: `BC`, `HL`
+
+
+# obj_set_flag
  - Sets the flag byte for a sprite.
 @todo complete doc
 
-**Parameters**: `A`-sprite number, `D`-flag
+**Parameters**: `A` - sprite number, `D` - flag
+
+**Destroys**: `BC`, `HL`
+
+
+# obj_get_flag
+ - Gets the flag byte for a sprite.
+
+**Parameters**: `A` - sprite number
+
+**Outputs**: `D` - flag
 
 **Destroys**: `BC`, `HL`
 
