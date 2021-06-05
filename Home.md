@@ -11,4 +11,5 @@ Files:
  - [[video.asm|video]]
  - [[sprite.asm|sprites]]
  - [[memory.asm|memory]]
- - [[interrupt.asm|interrupts]]
+ - [[string.asm|string]]
+ - [[joypad.asm|joypad]]
