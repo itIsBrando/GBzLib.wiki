@@ -6,8 +6,11 @@ List of routines:
  - [obj_init](#obj_init)
  - [obj_blit](#obj_blit)
  - [obj_set_tile](#obj_set_tile)
+ - [obj_get_tile](#obj_get_tile)
  - [obj_set_flag](#obj_set_flag)
- - [obj_move](#obj_move)
+ - [obj_get_flag](#obj_get_flag)
+ - [obj_set_position](#obj_set_position)
+ - [obj_get_position](#obj_get_positon)
 
 # obj_init
  - Initializes shadow OAM
@@ -32,7 +35,7 @@ List of routines:
 
 **Parameters**: `A`-sprite number (0-39), `D`-tile number
 
-**Destroys**: `AF`, `DE`, `HL`
+**Destroys**: `BC`, `HL`
 
 
 # obj_set_tile
@@ -41,13 +44,23 @@ List of routines:
 
 **Parameters**: `A`-sprite number, `D`-flag
 
-**Destroys**: `AF`, `DE`, `HL`
+**Destroys**: `BC`, `HL`
 
 
-# obj_move
- - Sets the position of a sprite.
+# obj_set_position
+ - Moves the sprite to (x, y).
  - Remember that the top left position of a sprite is at coordinate (8, 16).
 
-**Parameters**: `A`-sprite number, `H`-x, `L`-y
+**Parameters**: `A` - sprite number, `H` - x, `L` - y
 
-**Destroys**: `F`, `DE`, `HL`
+**Destroys**: `DE`, `HL`
+
+
+# obj_get_position
+ - Gets the position of a sprite.
+ - Remember that the top left position of a sprite is at coordinate (8, 16).
+
+**Parameters**: `A` - sprite number,
+
+**Outputs**: `H` - x, `L` - y
+**Destroys**: `DE`, `HL`
