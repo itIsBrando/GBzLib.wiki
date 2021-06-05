@@ -5,7 +5,7 @@ List of routines:
  - [bg_fill](#bg_fill)
  - [bg_init](#bg_init)
  - [bg_load_tiles](#bg_load_tiles)
- — [bg_move](#bg_move)
+ - [bg_move](#bg_move)
  - [memcpy_vram](#memcpy_vram)
  - [vid_vram_readable](#vid_vram_readable)
 
