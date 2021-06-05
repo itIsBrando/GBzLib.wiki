@@ -6,7 +6,7 @@ List of routines:
  - [obj_init](#obj_init)
  - [obj_blit](#obj_blit)
  - [obj_set_tile](#obj_set_tile)
- — [obj_set_flag](#obj_set_flag)
+ - [obj_set_flag](#obj_set_flag)
  - [obj_move](#obj_move)
 
 # obj_init
