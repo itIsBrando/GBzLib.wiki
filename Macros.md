@@ -35,5 +35,5 @@ List of routines:
 # cart_name
  - For use in the header
  - Automatically pads string with `0`s
-
+ - *ex:* `cart_name “Test Cart”`
 **Destroys**: `None`
