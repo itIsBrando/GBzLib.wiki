@@ -6,6 +6,7 @@ List of routines:
  - [bg_init](#bg_init)
  - [bg_load_tiles](#bg_load_tiles)
  - [bg_move](#bg_move)
+ - [bg_draw_tiles](#bg_draw_tiles)
  - [memcpy_vram](#memcpy_vram)
  - [vid_vram_readable](#vid_vram_readable)
 
@@ -14,6 +15,14 @@ List of routines:
  - Creates a filled rectangle background from (x, y) to (x+w, y+h) with a tile
 
 **Parameters**: `A`-tile, `L`-x, `H`-y, `B`-width, `C`-height
+
+**Destroys**: `All`
+
+
+# bg_draw_tiles
+ - Draw tiles in a rectangular pattern onto the screen, based on the tiles pointed by `DE`.
+
+**Parameters**: `H` - screen X, `L` - screen Y, `B` - width, `C` - height, `DE` - pointer to tile data
 
 **Destroys**: `All`
 
